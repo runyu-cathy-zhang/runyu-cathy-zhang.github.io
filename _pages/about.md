@@ -19,6 +19,18 @@ Recent Updates
 ----
 <div style="display: grid; grid-template-columns: 90px auto; gap: 14px 18px; line-height: 1.6;">
 
+  <span style="color: #4F81BD; font-weight: 700;">Dec 2026</span>
+  <span>
+    🎤 Together with Jiawei Zhang and Asuman Ozdaglar, I organized and chaired the CDC 2026 workshop
+    <a href="https://cdc26-genai.github.io/">
+      Generative AI Meets Control and Optimization: Theory, Algorithms, and Systems
+    </a>
+    in Honolulu on December 14.
+    We discussed how language models learn from verifiable rewards and how denoising can help solve constrained optimization problems.
+    Many thanks to our speakers—Yuejie Chi, Meisam Razaviyayn, Jingfeng Wu, Esteban A. Hernandez Vargas,
+    Na Li, Jiawei Zhang, Andrey Kharitenko, and Leonardo F. Toso—for their insightful talks!
+  </span>
+
   <span style="color: #4F81BD; font-weight: 700;">Oct 2026</span>
   <span>
     🧠 Excited to have served as a session lead at the
@@ -28,12 +40,11 @@ Recent Updates
 
   <span style="color: #4F81BD; font-weight: 700;">Sep 2026</span>
   <span>
-    🎤 Excited to present
+    🎤 I presented
     <a href="https://www.purdue.edu/science/events/glsiam-schedule-speakers.html">
       Denoising as Projection: Understanding Gradient-Guided Diffusion as Constrained Optimization
     </a>
     at the 2026 SIAM Great Lakes Section Meeting at Purdue University!
-    Looking forward to sharing this work with the scientific computing community.
   </span>
 
   <span style="color: #4F81BD; font-weight: 700;">Sep 2026</span>
@@ -47,16 +58,15 @@ Recent Updates
     <a href="https://sites.google.com/bu.edu/hybridarchforautonomy/home?authuser=0">
       Hybrid Architectures for Embodied Autonomy
     </a>.
-    See you in Pittsburgh! 🎉
   </span>
 
   <span style="color: #4F81BD; font-weight: 700;">Aug 2026</span>
   <span>
-    🎤 I am excited to give a talk at the
+    🎤 I gave a talk at the
     <a href="https://sites.google.com/mail.tau.ac.il/aicitiesworkshop/home">
       Artificially Intelligent Cities Workshop
     </a>,
-    held at New York University on August 27–29. See you in New York!
+    held at New York University on August 27–29.
   </span>
 
   <span style="color: #4F81BD; font-weight: 700;">Aug 2026</span>
@@ -79,19 +89,6 @@ Recent Updates
     This work provides a random-subspace perspective on our
     <a href="https://arxiv.org/abs/2509.24056">
       zeroth-order constrained optimization work
-    </a>.
-    See you in Hawaii!
-  </span>
-
-  <span style="color: #4F81BD; font-weight: 700;">Jul 2026</span>
-  <span>
-    🎤 We are excited to organize the CDC 2026 workshop
-    <a href="https://cdc26-genai.github.io/">
-      Generative AI Meets Control and Optimization: Theory, Algorithms, and Systems
-    </a>!
-    Join us in Honolulu on December 14—register
-    <a href="https://cdc2026.ieeecss.org/registration">
-      here
     </a>.
   </span>
 
@@ -136,16 +133,13 @@ Recent Updates
     works well for physics-informed neural networks.
   </span>
 
-  <span style="color: #4F81BD; font-weight: 700;">Mar 2026</span>
+  <span style="color: #4F81BD; font-weight: 700;">May 2026</span>
   <span>
-    🎤 I am excited to co-organize the ACC 2026 workshop
+    🎤 I co-organized the ACC 2026 workshop
     <a href="https://acc26-mas.github.io/">
       Toward Safe and Scalable Multi-Agent Systems: Bridging Control, RL, and Generative AI
-    </a>!
-    See you in New Orleans — register
-    <a href="https://acc2026.a2c2.org/registration">
-      here
-    </a>!
+    </a>
+    in New Orleans on May 26 with Gioele Zardini and Na Li.
   </span>
 
   <span style="color: #4F81BD; font-weight: 700;">Jan 2026</span>
@@ -155,7 +149,6 @@ Recent Updates
       Optimism as Risk-Seeking in Multi-Agent Reinforcement Learning
     </a>
     was accepted to IEEE Control Systems Letters (L-CSS) and the American Control Conference (ACC) 2026.
-    See you in New Orleans!
   </span>
 
   <span style="color: #4F81BD; font-weight: 700;">Dec 2025</span>
@@ -184,7 +177,6 @@ Recent Updates
     </a>
     was accepted to NeurIPS 2025!
     The paper leverages control techniques such as feedback linearization to analyze existing methods and design novel constrained optimization solvers.
-    See you in San Diego!
     Also, check out our
     <a href="http://arxiv.org/abs/2509.24056">
       zeroth-order extension
@@ -198,7 +190,6 @@ Recent Updates
     <a href="https://nerc2025.cis.cornell.edu/">
       2025 Northeast Robotics Colloquium (NERC)
     </a>.
-    See you at Cornell!
   </span>
 
   <span style="color: #4F81BD; font-weight: 700;">Apr 2025</span>
